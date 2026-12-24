@@ -1,0 +1,83 @@
+{
+  "realms": ["heavens", "mystic", "kingdom", "forge", "hearth", "underworld"],
+  "rows": [
+    [
+      {"id": "constellation", "src": "constellation.jpg"},
+      {"id": "astrologist", "src": "astrologist.jpg", "faces": [[0.63, 0.25, 0.2]]},
+      {"id": "galaxy", "src": "galaxy.jpg"},
+      {"id": "pilgrim", "src": "Apostle.jpg", "faces": [[0.5, 0.32, 0.2]]},
+      {"id": "cookieAngel", "src": "cookieangel.png", "faces": [[0.42, 0.3, 0.16]]},
+      {"id": "cookieGoddess", "src": "cookiegoddess.png", "faces": [[0.5, 0.24, 0.13]]},
+      {"id": "springGoddess", "src": "CookieGoddesss.jpg", "faces": [[0.45, 0.3, 0.15]]},
+      {"id": "omniscience", "src": "Omniscience.jpg", "faces": [[0.5, 0.2, 0.15]]},
+      {"id": "omnipotence", "src": "Omnipotence.jpg"},
+      {"id": "yin", "src": "Yin.png", "faces": [[0.45, 0.4, 0.24]]},
+      {"id": "yang", "src": "Yang.png", "faces": [[0.55, 0.28, 0.2]]}
+    ],
+    [
+      {"id": "storage", "src": "storage.jpg"},
+      {"id": "cardBooster", "src": "booster.jpg"},
+      {"id": "crystalCave", "src": "crystalCave.jpg"},
+      {"id": "alchemist", "src": "alchemist.png", "faces": [[0.56, 0.28, 0.16]]},
+      {"id": "scholar", "src": "scholar.jpg", "faces": [[0.57, 0.38, 0.17]]},
+      {"id": "mythicalScholar", "src": "dysonSphere.jpg", "faces": [[0.5, 0.6, 0.24]]},
+      {"id": "oldGod", "src": "cookiegod.jpg", "mono": true, "faces": [[0.58, 0.25, 0.18]]},
+      {"id": "godsgarden", "src": "godsgarden.jpg"},
+      {"id": "latetowork", "src": "latetowork.jpg", "faces": [[0.45, 0.36, 0.12]]},
+      {"id": "leyLine", "src": "gorgeous.jpg"},
+      {"id": "cookiePortal", "src": "cookieportal.jpg"}
+    ],
+    [
+      {"id": "oldKeep", "src": "cookieCastle.jpg"},
+      {"id": "mirrorLake", "src": "Temple.jpg"},
+      {"id": "acolyte", "src": "priest.jpg", "faces": [[0.6, 0.22, 0.15]]},
+      {"id": "squire", "src": "Knight.jpg", "faces": [[0.48, 0.45, 0.16]]},
+      {"id": "knight", "src": "knight.png", "faces": [[0.51, 0.51, 0.13]]},
+      {"id": "queen", "src": "queen.png", "faces": [[0.5, 0.33, 0.1]]},
+      {"id": "excalibur", "src": "excalibur.png"},
+      {"id": "priest", "src": "priest.png", "faces": [[0.5, 0.22, 0.13]]},
+      {"id": "apostle", "src": "apostle.png", "faces": [[0.51, 0.23, 0.13]]},
+      {"id": "cathedral", "src": "cathedral.jpg", "faces": [[0.5, 0.68, 0.12]]},
+      {"id": "cookieCastle", "src": "castle.png"}
+    ],
+    [
+      {"id": "fortuneCoin", "src": "coinflip.jpg"},
+      {"id": "bank", "src": "bank.png"},
+      {"id": "vault", "src": "bank.jpg", "mono": true, "zoom": 1.22},
+      {"id": "watchmaker", "src": "designer.jpg", "faces": [[0.45, 0.2, 0.17]]},
+      {"id": "designer", "src": "designer.png", "faces": [[0.5, 0.35, 0.15]]},
+      {"id": "factory", "src": "factory.png", "faces": [[0.75, 0.6, 0.1]]},
+      {"id": "cookieRobot", "src": "robot.png", "faces": [[0.46, 0.3, 0.16]]},
+      {"id": "theFaker", "src": "thefaker.jpg", "faces": [[0.55, 0.2, 0.16]], "cy": 1},
+      {"id": "cookieStand", "src": "factory.jpg", "faces": [[0.5, 0.25, 0.15]]},
+      {"id": "nightMarket", "src": "street.jpg"},
+      {"id": "museum", "src": "museum.jpg", "zoom": 1.12}
+    ],
+    [
+      {"id": "moonGarden", "src": "garden.jpg"},
+      {"id": "mine", "src": "mine.jpg"},
+      {"id": "goldenMine", "src": "golden_mine.jpg"},
+      {"id": "deliveryboy", "src": "deliveryboy.jpg", "faces": [[0.52, 0.2, 0.1]]},
+      {"id": "baker", "src": "cookieFactory.jpg", "faces": [[0.52, 0.24, 0.14]]},
+      {"id": "grandma", "src": "grandma.jpg", "mono": true, "faces": [[0.27, 0.2, 0.17], [0.73, 0.4, 0.17]]},
+      {"id": "wheatFields", "src": "farmer2.jpg", "faces": [[0.45, 0.6, 0.08]]},
+      {"id": "harvestGolem", "src": "cookierobot.jpg", "faces": [[0.49, 0.22, 0.13]]},
+      {"id": "farm", "src": "farmer.jpg", "mono": true, "zoom": 1.25},
+      {"id": "forestGuardian", "src": "forestGuardian.jpg", "faces": [[0.52, 0.4, 0.16]]},
+      {"id": "goldenGarden", "src": "goldenGarden.jpg"}
+    ],
+    [
+      {"id": "rain", "src": "rain.jpg"},
+      {"id": "sorrow", "src": "sorrow.jpg", "faces": [[0.5, 0.3, 0.14]]},
+      {"id": "skeleton", "src": "skeleton.jpg", "mono": true, "zoom": 1.35, "faces": [[0.52, 0.47, 0.1]]},
+      {"id": "berserker", "src": "berserk.jpg", "faces": [[0.5, 0.43, 0.15]]},
+      {"id": "demonPrince", "src": "demonlord.jpg", "faces": [[0.5, 0.24, 0.16]]},
+      {"id": "demonLord", "src": "demonlord.png", "faces": [[0.5, 0.38, 0.16]]},
+      {"id": "fallenAngel", "src": "fallenAngel.png", "faces": [[0.5, 0.25, 0.15]]},
+      {"id": "emberAngel", "src": "fallenAngel.jpg", "faces": [[0.5, 0.3, 0.14]]},
+      {"id": "vengeance", "src": "vengeance.jpg", "faces": [[0.5, 0.2, 0.12]]},
+      {"id": "destruction", "src": "destruction.jpg"},
+      {"id": "afterlife", "src": "afterlife.jpg"}
+    ]
+  ]
+}
