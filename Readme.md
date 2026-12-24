@@ -13,7 +13,20 @@ A fun and addictive idle game that combines the classic Cookie Clicker mechanics
 - Cards provide special bonuses and abilities
 - Get mythical cookies from quests and prestiging
 - Roll for rare, epic, legendary and mythical cards using mythical rolls
-- Build the best deck
+- Build the best deck: cards that touch in the Great Window bond when they sit side by side
+- 66 cards that are all panes of one stained-glass window
+- Works with mouse, touch and keyboard
+
+## 🎨 Card art
+
+Every card is cut from one 11 x 6 stained-glass window. `cookie-clicker/art/window.json` says which painting goes in which pane, and the same file decides which cards bond in the game. After changing it or adding a painting to `src/assets`, run this from `cookie-clicker`:
+
+```
+pip install opencv-python-headless numpy scipy
+python3 art/build_window.py
+```
+
+Card stats and text live in `src/game/cards.ts`. Run `npm test` to check the rules.
 
 ## 🛠️ Technologies Used
 
